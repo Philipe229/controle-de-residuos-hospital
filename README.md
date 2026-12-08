@@ -14,6 +14,8 @@ Sistema web desenvolvido em **Python (Flask)** para o lançamento, classificaç�
 ##  Aceder à Aplicação Online (Deploy)
 A aplicação encontra-se em funcionamento na nuvem através do Render:
  **[Aceder ao Sistema de Gestão de Resíduos](https://controle-de-residuos-hospital.onrender.com/)**
+ Users: admin
+ pass: ebserh2026
 
 ---
 
